@@ -4,8 +4,8 @@ title: 'กระเป๋าฉุกเฉินที่ดี ต้อง�
 description: 'จำนวนชิ้นไม่ใช่ทุกอย่าง ลองจัดของตามผู้ใช้จริง แยกสิ่งจำเป็น และทดลองหยิบก่อนเพิ่มอุปกรณ์'
 date: 2026-11-30
 category: preparedness
-cover: /images/ready-kit.svg
-coverAlt: 'ภาพประกอบกระเป๋าจัดอุปกรณ์ฉุกเฉิน'
+cover: /images/adventure-hero.webp
+coverAlt: 'ภาพประกอบสร้างด้วย AI ของกระเป๋าเดินทางและอุปกรณ์กลางแจ้ง'
 readingMinutes: 4
 draft: false
 demo: true

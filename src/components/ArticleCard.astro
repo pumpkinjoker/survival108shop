@@ -3,8 +3,11 @@ import type { CollectionEntry } from 'astro:content';
 import { categoryName } from '../lib/content';
 interface Props { post: CollectionEntry<'posts'>; }
 const { post } = Astro.props;
+const cover = post.data.cover.startsWith('/images/') && post.data.cover.endsWith('.svg')
+  ? ({ water: '/images/everyday-essentials.webp', power: '/images/everyday-essentials.webp', nature: '/images/outdoor-story.webp', preparedness: '/images/adventure-hero.webp' }[post.data.category])
+  : post.data.cover;
 ---
 <article class="article-card">
-  <a class="card-image" href={`/articles/${post.id}/`} tabindex="-1" aria-hidden="true"><img src={post.data.cover} alt="" width="720" height="480" loading="lazy" /><span class="image-label">FIELD NOTES</span></a>
+  <a class="card-image" href={`/articles/${post.id}/`} tabindex="-1" aria-hidden="true"><img src={cover} alt="" width="720" height="480" loading="lazy" style={`object-position:${post.data.category === 'preparedness' ? '76% 50%' : 'center'}`}/><span class="image-label">FIELD NOTES</span></a>
   <div class="card-content"><div class="card-meta"><span>{categoryName(post.data.category)}</span><span>{post.data.readingMinutes} นาที</span></div><h3><a href={`/articles/${post.id}/`}>{post.data.title}</a></h3><p>{post.data.description}</p><span class="card-footnote">{post.data.demo ? 'บทความตัวอย่าง' : 'อ่านบทความ'}</span></div>
 </article>

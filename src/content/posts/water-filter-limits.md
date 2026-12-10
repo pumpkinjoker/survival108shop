@@ -4,8 +4,8 @@ title: 'เครื่องกรองน้ำพกพา กรองอ�
 description: 'คำว่าเครื่องกรองน้ำไม่ได้บอกว่าดื่มน้ำได้ทุกแหล่ง เริ่มจากรู้แหล่งน้ำและข้อจำกัดของอุปกรณ์แต่ละรุ่น'
 date: 2026-12-03
 category: water
-cover: /images/water.svg
-coverAlt: 'ภาพประกอบขวดน้ำและเครื่องกรองน้ำพกพา'
+cover: /images/everyday-essentials.webp
+coverAlt: 'ภาพประกอบสร้างด้วย AI ของขวดน้ำและอุปกรณ์เตรียมพร้อม'
 readingMinutes: 4
 draft: false
 demo: true

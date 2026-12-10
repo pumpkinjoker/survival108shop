@@ -4,8 +4,8 @@ title: 'ฝึกสังเกตธรรมชาติ เริ่มจ�
 description: 'แยกสิ่งที่เห็นออกจากสิ่งที่คิด จดสถานที่ เวลา และคำถาม เพื่อรู้จักธรรมชาติรอบตัวอย่างเป็นระบบ'
 date: 2026-11-29
 category: nature
-cover: /images/field-notes.svg
-coverAlt: 'ภาพประกอบสมุดบันทึก ดินสอ และภูเขา'
+cover: /images/outdoor-story.webp
+coverAlt: 'ภาพประกอบสร้างด้วย AI ของนักเดินทางมองหุบเขาและป่า'
 readingMinutes: 3
 draft: false
 demo: true

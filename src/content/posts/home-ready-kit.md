@@ -4,8 +4,8 @@ title: 'เตรียมพร้อม 72 ชั่วโมง เริ่�
 description: 'น้ำ อาหาร ไฟ และแผนครอบครัว สำรวจสิ่งจำเป็นก่อนซื้ออุปกรณ์เพิ่ม แล้วจัดให้เหมาะกับชีวิตของเรา'
 date: 2026-12-01
 category: preparedness
-cover: /images/ready-kit.svg
-coverAlt: 'ภาพประกอบกระเป๋า ไฟฉาย น้ำ และอุปกรณ์เตรียมพร้อม'
+cover: /images/adventure-hero.webp
+coverAlt: 'ภาพประกอบสร้างด้วย AI ของกระเป๋าและอุปกรณ์บริเวณแคมป์ริมทะเลสาบ'
 readingMinutes: 5
 featured: true
 draft: false

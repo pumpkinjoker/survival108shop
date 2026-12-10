@@ -4,8 +4,8 @@ title: 'ถ้าคืนนี้ไฟดับ จะหาไฟฉาย�
 description: 'เริ่มจัดไฟสำรองและวิธีติดต่อให้หยิบใช้ได้จริง ก่อนตัดสินใจซื้อแบตเตอรี่ก้อนใหญ่หรืออุปกรณ์เพิ่ม'
 date: 2026-12-02
 category: power
-cover: /images/power.svg
-coverAlt: 'ภาพประกอบโคมไฟและแบตเตอรี่สำรอง'
+cover: /images/everyday-essentials.webp
+coverAlt: 'ภาพประกอบสร้างด้วย AI ของไฟคาดหัวและอุปกรณ์เตรียมพร้อม'
 readingMinutes: 3
 draft: false
 demo: true
