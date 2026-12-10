@@ -8,13 +8,11 @@
   --soft: #eee9df;
   --white: #faf7f0;
   --paper: #faf7f0;
-  --serif: 'Noto Serif Thai', Georgia, serif;
-  --hand: 'Caveat', cursive;
   background: var(--paper);
 }
 
 body { background: var(--paper); }
-h1, h2, h3 { font-family: var(--serif); letter-spacing: -.045em; }
+h1, h2, h3 { letter-spacing: -.045em; }
 a:hover { color: #8f3d1e; }
 .container { width: min(1320px, calc(100% - 72px)); }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
@@ -57,7 +55,7 @@ a:hover { color: #8f3d1e; }
 .adventure-hero h1 span { color: #fff; }
 .adventure-hero-description { color: #f0f0e5; font-size: 1.04rem; line-height: 1.75; margin-bottom: 22px; }
 .adventure-hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
-.hero-handnote { position: absolute; right: 6px; top: 53px; font-family: var(--hand); font-size: 2.25rem; line-height: .95; transform: rotate(-10deg); text-shadow: 0 2px 9px #0008; }
+.hero-handnote { position: absolute; right: 6px; top: 53px; font-size: 2.25rem; line-height: .95; transform: rotate(-10deg); text-shadow: 0 2px 9px #0008; }
 .hero-handnote span { display: block; margin-top: 14px; border-bottom: 2px solid #eeeede; transform: rotate(-10deg); width: 115px; }
 .hero-promises { display: flex; gap: 30px; margin-top: 35px; width: fit-content; }
 .hero-promises > span { display: flex; align-items: center; gap: 11px; }
@@ -81,7 +79,7 @@ a:hover { color: #8f3d1e; }
 .adventure-category-copy > svg { margin-bottom: 7px; }
 .adventure-category h3 { font-size: 1.02rem; letter-spacing: -.025em; line-height: 1.5; margin-bottom: 5px; font-weight: 500; }
 .adventure-category p { font-size: .7rem; color: #e1e8d9; line-height: 1.55; margin-bottom: 0; padding-right: 10px; }
-.category-circle { position: absolute; right: 12px; bottom: 45px; display: grid; place-items: center; height: 20px; width: 20px; border: 1px solid #d8e1d1; border-radius: 50%; font-size: .95rem; font-family: Arial, sans-serif; }
+.category-circle { position: absolute; right: 12px; bottom: 45px; display: grid; place-items: center; height: 20px; width: 20px; border: 1px solid #d8e1d1; border-radius: 50%; font-size: .95rem; }
 
 /* Guide feature, replacing the reference's subscription product offer. */
 .essentials-section { background: #eee5d8; border-block: 1px solid #e9dfd1; overflow: hidden; }
@@ -117,7 +115,7 @@ a:hover { color: #8f3d1e; }
 .outdoor-story-copy > p:not(.eyebrow) { color: #e6e8dc; font-size: .88rem; line-height: 1.8; margin-bottom: 18px; }
 .outdoor-story .button { font-size: .85rem; min-height: 42px; padding: 9px 19px; }
 .story-side { display: flex; flex-direction: column; align-items: end; gap: 32px; align-self: stretch; justify-content: space-between; padding-block: 15px 5px; }
-.story-handnote { font-family: var(--hand); transform: rotate(-8deg); font-size: 2.3rem; line-height: .9; padding-right: 20px; }
+.story-handnote { transform: rotate(-8deg); font-size: 2.3rem; line-height: .9; padding-right: 20px; }
 .story-values { display: flex; align-items: center; gap: 25px; }
 .story-values > span { display: flex; flex-direction: column; gap: 8px; font-size: .68rem; text-align: center; align-items: center; }
 
@@ -165,7 +163,7 @@ a:hover { color: #8f3d1e; }
 .footer-demo { font-size: .65rem; color: #b7c5b0; line-height: 1.8; display: block; }
 .footer-manifesto { display: grid; align-content: start; justify-items: start; padding-left: 10px; }
 .footer-manifesto > svg { margin-bottom: 8px; }
-.footer-manifesto > p { font: 500 .67rem/1.7 Arial, sans-serif; color: #edf0df; margin: 0 0 12px; letter-spacing: .1em; }
+.footer-manifesto > p { font: 500 .67rem/1.7 var(--font-sans); color: #edf0df; margin: 0 0 12px; letter-spacing: .1em; }
 .footer-manifesto > span { font-size: .73rem; line-height: 1.7; color: #c6d1bf; }
 .footer-bottom { border-color: #ffffff25; font-size: .65rem; padding-block: 18px; color: #bdcbb6; align-items: center; }
 .footer-bottom a { color: #d4decf; }
