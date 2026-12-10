@@ -1,0 +1,52 @@
+---
+import '../styles/global.css';
+import Icon from '../components/Icon.astro';
+interface Props { title?: string; description?: string; }
+const { title = 'Survival108 — รู้ให้จริง พร้อมให้รอด', description = 'ธรรมชาติ วิทยาศาสตร์ และการเตรียมพร้อมในชีวิตจริง อ่านให้เข้าใจ เลือกอุปกรณ์อย่างมีเหตุผล กับ Survival108' } = Astro.props;
+const path = Astro.url.pathname;
+---
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#123e32" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="th_TH" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{title}</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">ข้ามไปยังเนื้อหา</a>
+    <div class="demo-bar">เว็บไซต์ทดลอง <span>บทความตัวอย่าง • ยังไม่เปิดขายสินค้า</span></div>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/" aria-label="Survival108 หน้าแรก"><span class="brand-icon"><Icon name="compass" size={30}/></span><span>SURVIVAL<span class="brand-number">108</span><small>NATURE. SCIENCE. SURVIVAL.</small></span></a>
+        <nav class="desktop-nav" aria-label="เมนูหลัก">
+          <a href="/articles/" aria-current={path.startsWith('/articles') ? 'page' : undefined}>คลังความรู้</a>
+          <a href="/gear/" aria-current={path === '/gear/' ? 'page' : undefined}>เลือกอุปกรณ์</a>
+          <a href="/about/" aria-current={path === '/about/' ? 'page' : undefined}>เรื่องของเรา</a>
+        </nav>
+        <a class="button button-small header-cta" href="/start/">เริ่มเตรียมพร้อม</a>
+        <details class="mobile-nav">
+          <summary aria-label="เปิดเมนู"><span></span><span></span><span></span></summary>
+          <nav aria-label="เมนูมือถือ"><a href="/articles/">คลังความรู้</a><a href="/gear/">เลือกอุปกรณ์</a><a href="/about/">เรื่องของเรา</a><a href="/start/">เริ่มเตรียมพร้อม</a></nav>
+        </details>
+      </div>
+    </header>
+    <main id="main"><slot /></main>
+    <footer class="site-footer">
+      <div class="container footer-top">
+        <div><a class="brand" href="/">SURVIVAL<span class="brand-number">108</span></a><p>ความรู้ที่พกติดตัว<br/>ความพร้อมที่เริ่มได้วันนี้</p></div>
+        <div><strong>ออกสำรวจ</strong><a href="/articles/">คลังความรู้</a><a href="/gear/">เลือกอุปกรณ์</a><a href="/checklist/">เช็กลิสต์เตรียมพร้อม</a></div>
+        <div><strong>รู้จักเรา</strong><a href="/about/">เรื่องของ Survival108</a><a href="/editorial/">แนวทางเนื้อหาและ Affiliate</a><a href="/privacy/">ความเป็นส่วนตัว</a></div>
+        <div class="footer-note"><span class="eyebrow">STAY CURIOUS. STAY READY.</span><p>เริ่มจากความเข้าใจ<br/>แล้วค่อยเลือกสิ่งที่จำเป็น</p></div>
+      </div>
+      <div class="container footer-bottom"><span>© {new Date().getFullYear()} Survival108shop</span><span>ฉบับทดลอง · เนื้อหาตัวอย่างเพื่อทดสอบเว็บไซต์</span></div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+const groups = [
+  { icon:'sun', label:'ไฟและพลังงาน', text:'ระยะเวลาใช้งานจริง วิธีชาร์จ แบตเตอรี่สำรอง และการรับประกัน สำคัญกว่าความสว่างสูงสุดเพียงอย่างเดียว', href:'/articles/blackout-basics/', action:'อ่านก่อนเลือกไฟสำรอง' },
+  { icon:'water', label:'น้ำสะอาด', text:'ระบุให้ได้ว่าจะใช้กับน้ำแบบไหน เครื่องกรองแต่ละรุ่นมีข้อจำกัดต่างกัน และภาชนะเก็บน้ำก็เป็นส่วนสำคัญของระบบ', href:'/articles/water-filter-limits/', action:'เข้าใจข้อจำกัดเครื่องกรอง' },
+  { icon:'pack', label:'กระเป๋าและการจัดของ', text:'ขนาดที่เหมาะ การแบ่งช่อง น้ำหนักรวม และความง่ายในการหยิบใช้งาน ควรลองกับผู้ใช้จริง', href:'/articles/go-bag-weight/', action:'วางแผนกระเป๋าอพยพ' },
+];
+---
+<Base title="เลือกอุปกรณ์อย่างมีเหตุผล — Survival108"><section class="container page-intro"><p class="eyebrow">GEAR WITH A PURPOSE</p><h1>เลือกของให้ตรงกับชีวิต</h1><p>เข้าใจปัญหาก่อน แล้วค่อยเลือกอุปกรณ์ที่ช่วยแก้ได้จริง</p></section><section class="container section-tight"><div class="content-note">ขณะนี้ยังไม่มีรีวิวจากการทดสอบสินค้าจริงหรือร้านค้าที่เชื่อม Affiliate หน้านี้เป็นแนวทางเลือกอุปกรณ์ ไม่ใช่การจัดอันดับสินค้า</div><div class="start-grid">{groups.map(g=><article class="start-step"><Icon name={g.icon} size={40}/><h2>{g.label}</h2><p>{g.text}</p><a class="text-link" href={g.href}>{g.action}</a></article>)}</div><div class="editorial-callout"><span class="eyebrow">HOW WE WILL REVIEW</span><h2>รีวิวที่บอกทั้งสิ่งที่ทำได้ และข้อจำกัด</h2><p>เมื่อมีการทดสอบจริง เราจะแสดงรุ่นสินค้า วิธีทดสอบ เงื่อนไข วันที่ และความสัมพันธ์กับแบรนด์ โดยแยกข้อมูลผู้ผลิตออกจากผลที่สังเกตได้</p><a class="text-link" href="/editorial/">อ่านแนวทางเนื้อหาและ Affiliate</a></div></section></Base>

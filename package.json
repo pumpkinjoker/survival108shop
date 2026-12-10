@@ -1,0 +1,15 @@
+{
+  "name": "survival108shop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev --host 127.0.0.1",
+    "build": "astro build",
+    "preview": "astro preview --host 127.0.0.1",
+    "check:content": "node scripts/check-content.mjs"
+  },
+  "dependencies": { "astro": "7.2.9" },
+  "devDependencies": { "js-yaml": "4.3.2" },
+  "engines": { "node": ">=22.12.0" }
+}

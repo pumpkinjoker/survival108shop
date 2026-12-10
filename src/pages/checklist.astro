@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+const groups = [
+  { title:'น้ำและอาหาร', items:[['water','เตรียมน้ำสะอาดตามจำนวนคนและระยะเวลาที่วางแผน'],['food','เลือกอาหารที่ครอบครัวกินได้ และตรวจวิธีเตรียม'],['opener','ตรวจว่ามีอุปกรณ์เปิดภาชนะที่จำเป็น']] },
+  { title:'ไฟและการติดต่อ', items:[['light','ทดลองไฟฉายและเตรียมถ่านหรือวิธีชาร์จ'],['phone','เตรียมวิธีชาร์จโทรศัพท์สำรอง'],['contacts','จดเบอร์ติดต่อสำคัญและจุดนัดพบลงกระดาษ']] },
+  { title:'ของส่วนตัวและเอกสาร', items:[['meds','จัดยาประจำตัวตามคำแนะนำผู้รักษา'],['documents','เตรียมสำเนาเอกสารสำคัญและป้องกันความชื้น'],['hygiene','เตรียมของใช้สุขอนามัยตามสมาชิกในบ้าน'],['specific','ทบทวนของเฉพาะสำหรับเด็ก ผู้สูงอายุ หรือสัตว์เลี้ยง']] },
+  { title:'แผนและการทบทวน', items:[['route','คุยเรื่องจุดนัดพบและเส้นทางออกจากบ้าน'],['bag','ทดลองหยิบและแบกกระเป๋าจริง'],['review','กำหนดรอบตรวจสภาพและวันหมดอายุ']] },
+];
+---
+<Base title="เช็กลิสต์เตรียมพร้อม — Survival108"><section class="container page-intro"><p class="eyebrow">YOUR READINESS CHECKLIST</p><h1>ค่อย ๆ เตรียม ทีละข้อ</h1><p>รายการช่วยทบทวนเบื้องต้น ปรับให้เข้ากับบ้านและคนที่คุณดูแล</p></section><section class="container checklist-layout section-tight"><div class="checklist-items">{groups.map(g=><fieldset><legend>{g.title}</legend>{g.items.map(([id,label])=><label class="check-item"><input type="checkbox" data-check-id={id}/><span>{label}</span></label>)}</fieldset>)}</div><aside class="checklist-summary"><p class="eyebrow">MY PROGRESS</p><strong id="check-count">0 / 13</strong><p>ข้อที่ทบทวนแล้ว</p><progress id="check-progress" max="13" value="0" aria-label="ความคืบหน้าการทบทวน"></progress><p class="small-text">จำนวนข้อเป็นความคืบหน้าของเช็กลิสต์ ไม่ใช่คะแนนรับรองความปลอดภัย</p><button type="button" class="button" id="print-checklist">พิมพ์ / บันทึก PDF</button><button type="button" class="text-button" id="reset-checklist">ล้างรายการที่ติ๊ก</button><p class="small-text" id="storage-status">เก็บรายการไว้ในเบราว์เซอร์เครื่องนี้ ไม่ซิงก์ข้ามอุปกรณ์</p><noscript>เปิด JavaScript เพื่อบันทึกความคืบหน้าอัตโนมัติ หรือใช้เมนูพิมพ์ของเบราว์เซอร์</noscript></aside></section></Base>
+<script>
+  const key = 'survival108-checklist-v1';
+  const boxes = [...document.querySelectorAll<HTMLInputElement>('[data-check-id]')];
+  let storageAvailable = true;
+  try { const saved = JSON.parse(localStorage.getItem(key) ?? '[]'); if (Array.isArray(saved)) boxes.forEach(b=>{ b.checked=saved.includes(b.dataset.checkId); }); } catch { storageAvailable=false; }
+  function update(save=true) {
+    const done=boxes.filter(b=>b.checked);
+    document.querySelector('#check-count')!.textContent=`${done.length} / ${boxes.length}`;
+    const progress=document.querySelector<HTMLProgressElement>('#check-progress')!; progress.max=boxes.length; progress.value=done.length;
+    if (save) try { localStorage.setItem(key,JSON.stringify(done.map(b=>b.dataset.checkId))); } catch { storageAvailable=false; }
+    if (!storageAvailable) document.querySelector('#storage-status')!.textContent='เบราว์เซอร์ไม่อนุญาตให้บันทึก รายการจะอยู่เฉพาะหน้านี้';
+  }
+  boxes.forEach(b=>b.addEventListener('change',()=>update()));
+  document.querySelector('#print-checklist')?.addEventListener('click',()=>window.print());
+  document.querySelector('#reset-checklist')?.addEventListener('click',()=>{ if(window.confirm('ล้างเครื่องหมายที่ติ๊กทั้งหมดในเช็กลิสต์นี้?')) { boxes.forEach(b=>b.checked=false); update(); } });
+  update(false);
+</script>
