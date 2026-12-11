@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="8" fill="#24382b"/><path d="m5 47 20-33 14 22 8-14 15 25H5Z" fill="none" stroke="#faf7f0" stroke-width="3" stroke-linejoin="round"/><path d="m17 29 8 6 6-10M42 31l5 4 4-5" fill="none" stroke="#d78048" stroke-width="3" stroke-linejoin="round"/></svg>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #b94c20;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <path class="cls-1" d="M400,0C179.09,0,0,179.09,0,400s179.09,400,400,400,400-179.09,400-400S620.91,0,400,0ZM490,490v210h-180v-210H100v-180h210V100h180v210h210v180H490Z"/>
+  </g>
+</svg>
