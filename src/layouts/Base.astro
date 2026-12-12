@@ -27,7 +27,10 @@ const path = Astro.url.pathname;
     <a class="skip-link" href="#main">ข้ามไปยังเนื้อหา</a>
     <div class="outdoor-topbar"><div class="container"><span><Icon name="mountain" size={17}/> KNOW MORE. BE READY.</span><span><Icon name="book" size={16}/> ความรู้ที่เริ่มได้ในชีวิตจริง</span><span><Icon name="leaf" size={17}/> ธรรมชาติ · วิทยาศาสตร์ · การเตรียมพร้อม</span></div></div>
     <header class="site-header"><div class="container header-inner">
-      <a class="brand" href="/" aria-label="Survival108 หน้าแรก"><span class="brand-mountains"><Icon name="mountain" size={49}/></span><span>SURVIVAL<span class="brand-number">108</span><small>KNOW MORE. BE READY.</small></span></a>
+      <a class="brand" href="/" aria-label="Survival108shop หน้าแรก">
+        <img class="brand-symbol" src="/favicon.svg" width="48" height="48" alt="" />
+        <img class="brand-wordmark" src="/images/survival108-logo.svg" width="100" height="60" alt="" />
+      </a>
       <nav class="desktop-nav" aria-label="เมนูหลัก"><a href="/articles/" aria-current={path.startsWith('/articles') ? 'page' : undefined}>คลังความรู้</a><a href="/start/" aria-current={path === '/start/' ? 'page' : undefined}>เริ่มเตรียมพร้อม</a><a href="/gear/" aria-current={path === '/gear/' ? 'page' : undefined}>เลือกอุปกรณ์</a><a href="/about/" aria-current={path === '/about/' ? 'page' : undefined}>เรื่องของเรา</a></nav>
       <form class="header-search" action="/articles/" method="get" role="search" aria-label="ค้นหาบทความ"><label class="sr-only" for="header-query">ค้นหาความรู้และอุปกรณ์</label><input id="header-query" name="q" type="search" placeholder="ค้นหาความรู้ อุปกรณ์ การผจญภัย…"/><button type="submit" aria-label="ค้นหา"><Icon name="search" size={20}/></button></form>
       <a class="header-checklist" href="/checklist/" aria-label="เปิดเช็กลิสต์เตรียมพร้อม"><Icon name="checklist" size={27}/><span>เช็กลิสต์</span></a>
@@ -36,7 +39,14 @@ const path = Astro.url.pathname;
     <main id="main"><slot /></main>
     <section class="trail-invitation" aria-labelledby="invitation-title"><div class="container trail-invitation-inner"><div class="invitation-icon"><Icon name="compass" size={40}/></div><div class="invitation-copy"><p class="eyebrow">START YOUR NEXT CHAPTER</p><h2 id="invitation-title">ก้าวแรกของความพร้อม เริ่มที่คุณ</h2><p>สำรวจสิ่งที่มี เติมสิ่งที่ขาด ด้วยเช็กลิสต์สำหรับบ้านของคุณ</p></div><a class="button button-orange" href="/checklist/">เปิดเช็กลิสต์เตรียมพร้อม</a></div><div class="pine-line" aria-hidden="true"></div></section>
     <footer class="site-footer"><div class="container footer-top">
-      <div class="footer-brand"><a class="brand" href="/" aria-label="Survival108 หน้าแรก"><span class="brand-mountains"><Icon name="mountain" size={49}/></span><span>SURVIVAL<span class="brand-number">108</span><small>KNOW MORE. BE READY.</small></span></a><p>ความรู้ที่พกติดตัว<br/>ความพร้อมที่เริ่มได้วันนี้</p><span class="footer-demo">เว็บไซต์ทดลอง · ยังไม่เปิดขายสินค้า</span></div>
+      <div class="footer-brand">
+        <a class="brand" href="/" aria-label="Survival108shop หน้าแรก">
+          <img class="brand-symbol" src="/favicon.svg" width="48" height="48" alt="" />
+          <img class="brand-wordmark" src="/images/survival108-logo.svg" width="100" height="60" alt="" />
+        </a>
+        <p>ความรู้ที่พกติดตัว<br/>ความพร้อมที่เริ่มได้วันนี้</p>
+        <span class="footer-demo">เว็บไซต์ทดลอง · ยังไม่เปิดขายสินค้า</span>
+      </div>
       <div><strong>ออกสำรวจ</strong><a href="/articles/">คลังความรู้</a><a href="/articles/?category=nature">ธรรมชาติและวิทยาศาสตร์</a><a href="/articles/?category=water">น้ำและอาหาร</a><a href="/articles/?category=power">ไฟและพลังงาน</a></div>
       <div><strong>เตรียมพร้อม</strong><a href="/start/">เริ่มต้นที่นี่</a><a href="/gear/">แนวทางเลือกอุปกรณ์</a><a href="/checklist/">เช็กลิสต์ของฉัน</a><a href="/articles/home-ready-kit/">คู่มือ 72 ชั่วโมง</a></div>
       <div><strong>เรื่องของเรา</strong><a href="/about/">รู้จัก Survival108</a><a href="/editorial/">แนวทางเนื้อหาและ Affiliate</a><a href="/privacy/">ความเป็นส่วนตัว</a></div>

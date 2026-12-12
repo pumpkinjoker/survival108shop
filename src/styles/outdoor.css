@@ -30,11 +30,9 @@ a:hover { color: #8f3d1e; }
 .outdoor-topbar span { display: inline-flex; align-items: center; gap: 8px; font-size: .7rem; letter-spacing: .055em; }
 .site-header { background: #faf7f0f7; border-color: #ded9ce; }
 .header-inner { height: 86px; gap: 26px; }
-.brand { font-size: 1.45rem; gap: 7px; letter-spacing: -.055em; line-height: 1.1; flex-shrink: 0; }
-.brand-number { margin-left: 1px; }
-.brand small { margin-top: 7px; color: #394b3b; font-size: .58rem; letter-spacing: .155em; font-weight: 600; }
-.brand-mountains { display: flex; align-items: center; }
-.brand-mountains svg { stroke-width: 1.9; }
+.brand { gap: 9px; flex-shrink: 0; }
+.brand-symbol { width: 48px; }
+.brand-wordmark { width: 100px; }
 .desktop-nav { margin-left: 13px; gap: 23px; flex-shrink: 0; font-size: .84rem; }
 .desktop-nav a { padding-block: 7px; border-bottom: 2px solid transparent; }
 .desktop-nav a[aria-current] { border-color: var(--orange); }
@@ -153,9 +151,6 @@ a:hover { color: #8f3d1e; }
 /* Dark forest footer */
 .site-footer { background: #203528; color: #f1eee3; border: 0; padding-top: 37px; }
 .footer-top { grid-template-columns: 1.5fr 1fr 1fr 1fr 1.1fr; gap: 25px; padding-bottom: 30px; }
-.site-footer .brand { color: #f3f1e5; font-size: 1.35rem; }
-.site-footer .brand small { color: #d0d9c8; font-size: .5rem; }
-.site-footer .brand-number { color: #edb17c; }
 .footer-top > div > strong { font-size: .83rem; margin-bottom: 17px; font-weight: 500; }
 .footer-top > div > a:not(.brand) { color: #d1dacb; font-size: .75rem; margin-block: 10px; line-height: 1.6; }
 .footer-top > div > a:hover { color: #fff; }
@@ -192,8 +187,7 @@ a:hover { color: #8f3d1e; }
   .desktop-nav { gap: 16px; margin-left: 5px; font-size: .8rem; }
   .header-search { max-width: 230px; }
   .header-checklist span { display: none; }
-  .brand { font-size: 1.3rem; }
-  .brand-mountains svg { width: 42px; }
+  .brand-symbol { width: 42px; }
   .adventure-hero-inner { min-height: 560px; }
   .adventure-hero h1 { font-size: 4rem; }
   .hero-promises { gap: 23px; }
@@ -255,9 +249,8 @@ a:hover { color: #8f3d1e; }
   .outdoor-topbar span { font-size: .65rem; }
   .outdoor-topbar span:not(:first-child) { display: none; }
   .header-inner { height: 72px; gap: 14px; }
-  .brand { font-size: 1.3rem; }
-  .brand small { font-size: .5rem; margin-top: 6px; }
-  .brand-mountains svg { width: 42px; height: 42px; }
+  .brand-symbol { width: 40px; }
+  .brand-wordmark { width: 85px; }
   .desktop-nav { display: none; }
   .header-checklist { margin-left: auto; }
   .header-checklist svg { width: 25px; }
@@ -351,8 +344,8 @@ a:hover { color: #8f3d1e; }
   .inner-page .ready-banner { margin-bottom: 40px; }
 }
 @media (max-width: 360px) {
-  .brand { font-size: 1.15rem; }
-  .brand-mountains svg { width: 35px; }
+  .brand-symbol { width: 35px; }
+  .brand-wordmark { width: 76px; }
   .header-inner { gap: 10px; }
   .adventure-hero-actions .button { padding-inline: 11px; font-size: .79rem; }
   .adventure-category h3 { font-size: .88rem; }
